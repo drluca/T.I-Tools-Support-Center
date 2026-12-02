@@ -1,15 +1,29 @@
-TI-Tools Support Center
+# TI-Tools Support Center
 
-TI-Tools é uma ferramenta corporativa desenvolvida em PowerShell para auxiliar analistas de suporte, técnicos de TI e administradores de sistemas na manutenção, diagnóstico e recuperação de estações Windows.
+Ferramenta corporativa em PowerShell para analistas de suporte, técnicos de TI e administradores de sistemas. Ajuda na manutenção, diagnóstico e recuperação de estações Windows.
 
-A solução centraliza procedimentos operacionais frequentemente utilizados em atividades de Service Desk e Infraestrutura, incluindo limpeza do sistema, diagnóstico de rede, verificação de integridade do Windows, reparo de inicialização (BCD) e inventário de hardware, promovendo maior produtividade, padronização e confiabilidade nos atendimentos.
+**Versão atual:** 1.2.0
 
-Recursos
+## Recursos
 
-✅ Limpeza e manutenção do sistema
-✅ Diagnóstico avançado de rede
-✅ Verificação de discos e sistema de arquivos
-✅ Reparo de Windows com SFC e DISM
-✅ Recuperação de inicialização (BCD)
-✅ Inventário de hardware e software
-✅ Ferramentas de suporte e troubleshooting
+- ✅ Limpeza e otimização do sistema
+- ✅ Rede e conectividade (DNS, DHCP, ping, teste de porta TCP)
+- ✅ Reparação do Windows (SFC, DISM, gpupdate)
+- ✅ Disco e armazenamento, com gerenciador DiskPart guiado
+- ✅ Recuperação de inicialização (BCD e boot)
+- ✅ Processos, serviços e desempenho
+- ✅ Segurança (Defender, Firewall, BitLocker)
+- ✅ Inventário de hardware e software, com relatório HTML para chamados
+- ✅ Diagnóstico completo de S.O. e hardware (BSOD, WHEA, drivers, SMART)
+- ✅ Reparos rápidos (rede, Windows Update, fila de impressão)
+- ✅ Busca por palavra no menu principal (ex.: `dns`, `impressora`, `formatar`)
+
+## Requisitos
+
+- Windows com PowerShell 5.1 ou superior
+- Algumas opções exigem execução como Administrador
+
+## Como executar
+
+```powershell
+.\TI-Tools.ps1
